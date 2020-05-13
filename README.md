@@ -1,2 +1,2 @@
-# AGNet
+# AGNet is coming soon.
 
