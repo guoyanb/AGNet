@@ -13,5 +13,5 @@ The code is mainly written in Python (3.5) using Keras (2.1.0) with tensorflow b
 
 
 
-Data can be downloaded at 'https://github.com/minxueric/ismb2017_lstm.'.
+Data can be downloaded at 'https://github.com/minxueric/ismb2017._lstm'.
 
