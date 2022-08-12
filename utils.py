@@ -23,9 +23,7 @@ from sklearn.model_selection import KFold
 from attention import *
 import matplotlib.pyplot as plt
 import numpy as np
-
 seed1 = 2019
-
 def pearson_r(y_true, y_pred):
     x = y_true
     y = y_pred
