@@ -8,7 +8,6 @@ from keras.engine import InputSpec
 from keras.layers import Flatten
 import tensorflow as tf
 seed1 = 2019
-
 class Attention(Layer):
     def __init__(self,
                  W_regularizer=None, b_regularizer=None,
