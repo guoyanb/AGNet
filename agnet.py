@@ -23,7 +23,6 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import numpy as np
 from sklearn import metrics  
-
 rate = 0.2
 L2_value = 0.001                 
 print ('drop rate|L2_value',rate,L2_value)
